@@ -56,13 +56,25 @@
 
 ## 安装
 
-在 DSH 的 **Plugins / 插件** 页面添加来源，或使用命令：
+### DSH 桌面版
 
-```sh
-dsh plugin add github:Qing45/dsh-ql-translate
+打开侧边栏的 **Plugins / 插件**，点击 **Add plugin / 添加插件**，在「包名或地址」中填入：
+
+```text
+github:Qing45/dsh-ql-translate
 ```
 
-也可以将本仓库克隆到本地后，在 DSH 的 **Plugins / 插件** 页面使用「Add plugin」选择该目录。安装前请确认来源与权限清单；安装或更新后按页面提示刷新，必要时 ⌘Q 重开 DSH。
+也可以填完整仓库地址 `https://github.com/Qing45/dsh-ql-translate`，或本机克隆目录的绝对路径。确认来源与权限清单后安装，按页面提示刷新，必要时 ⌘Q 重开 DSH。
+
+### 命令行 profile
+
+在已安装 `dsh` CLI 的环境里，把 `<profile>` 换成要安装到的 profile 名称（例如 `web`）：
+
+```sh
+dsh plugin --profile <profile> add github:Qing45/dsh-ql-translate
+```
+
+`desktop` profile 由桌面应用管理，请使用上面的 **Plugins** 页面安装，不要在命令行里指定 `desktop`。
 
 ## 开发与测试
 
