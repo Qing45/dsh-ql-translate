@@ -1,0 +1,68 @@
+{
+  "name": "dsh-ql-translate",
+  "version": "1.0.0",
+  "description": "侧边栏整页翻译（DeepSeek Harness）：一键翻译英文网页、文字版 PDF、Word 和 Markdown；Bing/Google 免费机翻，长内容批量提速，不消耗模型额度。",
+  "license": "MIT",
+  "author": "Qing45",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qing45/dsh-ql-translate.git"
+  },
+  "homepage": "https://github.com/Qing45/dsh-ql-translate#readme",
+  "bugs": {
+    "url": "https://github.com/Qing45/dsh-ql-translate/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "translation",
+    "translate",
+    "sidebar",
+    "browser",
+    "pdf",
+    "docx",
+    "markdown",
+    "bing",
+    "google-translate"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

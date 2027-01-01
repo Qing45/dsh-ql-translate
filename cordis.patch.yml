@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-ql-translate
+      name: dsh-ql-translate
+      config:
+        provider: bing
+        targetLanguage: zh-CN
