@@ -2,7 +2,7 @@
 
 在 DSH 桌面版的原生右侧边栏里，一键把当前打开的英文内容翻成简体中文。
 
-> 仓库：<https://github.com/Qing45/dsh-ql-translate> · 问题反馈：<https://github.com/Qing45/dsh-ql-translate/issues> · MIT License
+> 仓库：<https://github.com/Qing45/dsh-ql-translate> · npm：<https://www.npmjs.com/package/dsh-ql-translate> · 问题反馈：<https://github.com/Qing45/dsh-ql-translate/issues> · MIT License
 
 ## 用途
 
@@ -56,21 +56,25 @@
 
 ## 安装
 
+已发布到 npm：[`dsh-ql-translate@1.0.0`](https://www.npmjs.com/package/dsh-ql-translate)，也可以直接从 GitHub 安装。
+
 ### DSH 桌面版
 
 打开侧边栏的 **Plugins / 插件**，点击 **Add plugin / 添加插件**，在「包名或地址」中填入：
 
 ```text
-github:Qing45/dsh-ql-translate
+dsh-ql-translate
 ```
 
-也可以填完整仓库地址 `https://github.com/Qing45/dsh-ql-translate`，或本机克隆目录的绝对路径。确认来源与权限清单后安装，按页面提示刷新，必要时 ⌘Q 重开 DSH。
+如果刚发布未满 24 小时、pnpm 暂时没有选中新版本，请改填 `dsh-ql-translate@1.0.0`。也可以改填 GitHub 来源 `github:Qing45/dsh-ql-translate`；完整仓库地址 `https://github.com/Qing45/dsh-ql-translate` 或本机克隆目录的绝对路径同样可用。确认来源与权限清单后安装，按页面提示刷新，必要时 ⌘Q 重开 DSH。
 
 ### 命令行 profile
 
 在已安装 `dsh` CLI 的环境里，把 `<profile>` 换成要安装到的 profile 名称（例如 `web`）：
 
 ```sh
+dsh plugin --profile <profile> add dsh-ql-translate
+# 或者直接从 GitHub 安装：
 dsh plugin --profile <profile> add github:Qing45/dsh-ql-translate
 ```
 
